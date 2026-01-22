@@ -129,3 +129,6 @@ mvn -f "C:\Users\Pedro\OneDrive\Área de Trabalho\Faculdade_project\contasPagarR
 - Adicionar validações e máscaras de entrada (CPF/CNPJ, campos monetários).
 - Implementar camadas de serviço com transações para operações que envolvem múltiplos DAOs.
 - Adicionar testes de UI (TestFX) se desejar automação de interface.
+
+
+---
